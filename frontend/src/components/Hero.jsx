@@ -72,7 +72,7 @@ function Hero() {
             </p>
 
             <a
-              href="/Jatin-Dev.pdf"
+              href="/Resume3.pdf"
               download
               className="inline-flex items-center justify-center px-7 py-3 bg-primary text-white font-semibold rounded-md hover:opacity-90 transition"
             >
